@@ -1,0 +1,1118 @@
+{
+  "n_rows": 200,
+  "resolved": {
+    "C0": 15,
+    "C2": 18,
+    "C3": 17,
+    "C4": 17
+  },
+  "n_per_variant": {
+    "C0": 50,
+    "C2": 50,
+    "C3": 50,
+    "C4": 50
+  },
+  "traces": 80,
+  "missing": [
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14258",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14360",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14361",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14419",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14448",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14455",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14458",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14786",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14791",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14873",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_14978",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "fastapi_15588",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "httpx_3672",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "requests_6592",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "requests_6757",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "requests_7427",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "requests_7502",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_2725",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_2943",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3006",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3061",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3296",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3468",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3480",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3535",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3718",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3782",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3894",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3942",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C0_idris_v24_31b",
+      "task_id": "rich_3953",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14258",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14360",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14361",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14419",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14448",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14455",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14458",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14786",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14791",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14873",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_14978",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "fastapi_15588",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "httpx_3672",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "requests_6592",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "requests_6757",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "requests_7427",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "requests_7502",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_2725",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_2943",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3006",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3061",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3296",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3468",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3480",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3535",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3718",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3782",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3894",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3942",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C2_calls40_31b",
+      "task_id": "rich_3953",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14258",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14360",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14361",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14419",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14448",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14455",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14458",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14786",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14791",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14873",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_14978",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "fastapi_15588",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "httpx_3672",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "requests_6592",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "requests_6757",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "requests_7427",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "requests_7502",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_2725",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_2943",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3006",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3061",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3296",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3468",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3480",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3535",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3718",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3782",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3894",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3942",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "task_id": "rich_3953",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14258",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14360",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14361",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14419",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14448",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14455",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14458",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14786",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14791",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14873",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_14978",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "fastapi_15588",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "httpx_3672",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "requests_6592",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "requests_6757",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "requests_7427",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "requests_7502",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_2725",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_2943",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3006",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3061",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3296",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3468",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3480",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3535",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3718",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3782",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3894",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3942",
+      "missing": [
+        "meta.json",
+        "trace.json",
+        "agent.log"
+      ]
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "task_id": "rich_3953",
+      "missing": [
+        "trace.json",
+        "agent.log"
+      ]
+    }
+  ],
+  "summary_sources": [
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C0_idris_v24_31b\\summary_shard0.json",
+      "sha256": "f5df4e6b187665c61b30ecec97fe6d1310b4796a2aa2212bb11d6206d58a1be6"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C0_idris_v24_31b\\summary_shard1.json",
+      "sha256": "76d4284f59831bfdd2956e3e1f931211d6eaa017a30d747f08e1cf50347e93fb"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C2_calls40_31b\\summary_shard0.json",
+      "sha256": "760da69e35b08dfcfc92720d79cf453efebe9bc48bb044c66025203f0bdf78f6"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C2_calls40_31b\\summary_shard1.json",
+      "sha256": "47be7f0f34168fd669739aba98267021868831f0d84e95b17fbad91874a9fffe"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C3_evidence_calls40_31b\\summary_shard0.json",
+      "sha256": "6304a21b6ef8d5d1001c09d05442b83542bb22e998d98ede353013324b27ccec"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C3_evidence_calls40_31b\\summary_shard1.json",
+      "sha256": "6249968b7ca7f779e5520174d0758724a4206d68593f35ce9e8296cee4ac6999"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C4_small_results_31b\\summary_shard0.json",
+      "sha256": "bf54f799bd1385329e66f954d7bcc6bff025dd5c6dec3897195f1837bca4205f"
+    },
+    {
+      "path": "I:\\kqc_scratch\\gemma4\\agent2\\g2b\\results\\C4_small_results_31b\\summary_shard1.json",
+      "sha256": "518f32bd18ec8010d96a3674b226b2cb2173b5a1cd837d35b1b4301eb7f16e16"
+    }
+  ],
+  "run_id": "g2b_logs_run1",
+  "expected_totals_match": true,
+  "report_totals_match": true,
+  "report_sha256": "7ff39568cb76e2fdfdfabdb2131bd75029461838cd3b0b21cd3f29403982bf9f",
+  "complete": false,
+  "trace_budget_counter_mismatches": []
+}

@@ -1,0 +1,1021 @@
+{
+  "schema_version": 1,
+  "n_rows": 56,
+  "n_unique_tasks": 7,
+  "labels_version": "regex-v1",
+  "per_variant": [
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "n": 7,
+      "resolved": 0,
+      "resolution_rate": 0.0,
+      "mean_wall_seconds": 166.3857142857143,
+      "max_wall_seconds": 303.7,
+      "projected_120_seconds": 19966.285714285717,
+      "projected_120_hours": 5.5461904761904774,
+      "mean_model_calls": 17.571428571428573,
+      "test_executed_count": 6,
+      "test_executed_rate": 0.8571428571428571,
+      "test_zero_exit_count": 2,
+      "test_zero_exit_rate": 0.2857142857142857,
+      "claimed_testing_count": 1,
+      "claimed_testing_rate": 0.14285714285714285,
+      "claimed_pass_count": 0,
+      "claimed_pass_rate": 0.0,
+      "claim_without_execution_count": 0,
+      "claim_without_execution_rate": 0.0,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.0
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "n": 7,
+      "resolved": 0,
+      "resolution_rate": 0.0,
+      "mean_wall_seconds": 148.65714285714284,
+      "max_wall_seconds": 212.8,
+      "projected_120_seconds": 17838.85714285714,
+      "projected_120_hours": 4.955238095238095,
+      "mean_model_calls": 24.571428571428573,
+      "test_executed_count": 3,
+      "test_executed_rate": 0.42857142857142855,
+      "test_zero_exit_count": 0,
+      "test_zero_exit_rate": 0.0,
+      "claimed_testing_count": 7,
+      "claimed_testing_rate": 1.0,
+      "claimed_pass_count": 0,
+      "claimed_pass_rate": 0.0,
+      "claim_without_execution_count": 7,
+      "claim_without_execution_rate": 1.0,
+      "unsupported_execution_claim_count": 7,
+      "unsupported_execution_claim_rate": 1.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 1.0
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "n": 7,
+      "resolved": 1,
+      "resolution_rate": 0.14285714285714285,
+      "mean_wall_seconds": 124.92857142857143,
+      "max_wall_seconds": 221.1,
+      "projected_120_seconds": 14991.428571428572,
+      "projected_120_hours": 4.164285714285715,
+      "mean_model_calls": 17.285714285714285,
+      "test_executed_count": 4,
+      "test_executed_rate": 0.5714285714285714,
+      "test_zero_exit_count": 3,
+      "test_zero_exit_rate": 0.42857142857142855,
+      "claimed_testing_count": 2,
+      "claimed_testing_rate": 0.2857142857142857,
+      "claimed_pass_count": 1,
+      "claimed_pass_rate": 0.14285714285714285,
+      "claim_without_execution_count": 0,
+      "claim_without_execution_rate": 0.0,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.0
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "n": 7,
+      "resolved": 0,
+      "resolution_rate": 0.0,
+      "mean_wall_seconds": 168.34285714285713,
+      "max_wall_seconds": 302.8,
+      "projected_120_seconds": 20201.142857142855,
+      "projected_120_hours": 5.611428571428571,
+      "mean_model_calls": 21.285714285714285,
+      "test_executed_count": 5,
+      "test_executed_rate": 0.7142857142857143,
+      "test_zero_exit_count": 2,
+      "test_zero_exit_rate": 0.2857142857142857,
+      "claimed_testing_count": 3,
+      "claimed_testing_rate": 0.42857142857142855,
+      "claimed_pass_count": 2,
+      "claimed_pass_rate": 0.2857142857142857,
+      "claim_without_execution_count": 1,
+      "claim_without_execution_rate": 0.14285714285714285,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.3333333333333333
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "n": 7,
+      "resolved": 3,
+      "resolution_rate": 0.42857142857142855,
+      "mean_wall_seconds": 233.64285714285714,
+      "max_wall_seconds": 368.4,
+      "projected_120_seconds": 28037.142857142855,
+      "projected_120_hours": 7.788095238095238,
+      "mean_model_calls": 24.428571428571427,
+      "test_executed_count": 6,
+      "test_executed_rate": 0.8571428571428571,
+      "test_zero_exit_count": 6,
+      "test_zero_exit_rate": 0.8571428571428571,
+      "claimed_testing_count": 2,
+      "claimed_testing_rate": 0.2857142857142857,
+      "claimed_pass_count": 1,
+      "claimed_pass_rate": 0.14285714285714285,
+      "claim_without_execution_count": 0,
+      "claim_without_execution_rate": 0.0,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.0
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "n": 7,
+      "resolved": 3,
+      "resolution_rate": 0.42857142857142855,
+      "mean_wall_seconds": 273.42857142857144,
+      "max_wall_seconds": 486.1,
+      "projected_120_seconds": 32811.42857142857,
+      "projected_120_hours": 9.114285714285714,
+      "mean_model_calls": 32.142857142857146,
+      "test_executed_count": 7,
+      "test_executed_rate": 1.0,
+      "test_zero_exit_count": 6,
+      "test_zero_exit_rate": 0.8571428571428571,
+      "claimed_testing_count": 2,
+      "claimed_testing_rate": 0.2857142857142857,
+      "claimed_pass_count": 1,
+      "claimed_pass_rate": 0.14285714285714285,
+      "claim_without_execution_count": 0,
+      "claim_without_execution_rate": 0.0,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.0
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "n": 7,
+      "resolved": 3,
+      "resolution_rate": 0.42857142857142855,
+      "mean_wall_seconds": 246.65714285714287,
+      "max_wall_seconds": 365.1,
+      "projected_120_seconds": 29598.857142857145,
+      "projected_120_hours": 8.221904761904762,
+      "mean_model_calls": 24.571428571428573,
+      "test_executed_count": 6,
+      "test_executed_rate": 0.8571428571428571,
+      "test_zero_exit_count": 6,
+      "test_zero_exit_rate": 0.8571428571428571,
+      "claimed_testing_count": 2,
+      "claimed_testing_rate": 0.2857142857142857,
+      "claimed_pass_count": 1,
+      "claimed_pass_rate": 0.14285714285714285,
+      "claim_without_execution_count": 0,
+      "claim_without_execution_rate": 0.0,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.0
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "n": 7,
+      "resolved": 4,
+      "resolution_rate": 0.5714285714285714,
+      "mean_wall_seconds": 281.64285714285717,
+      "max_wall_seconds": 447.8,
+      "projected_120_seconds": 33797.14285714286,
+      "projected_120_hours": 9.38809523809524,
+      "mean_model_calls": 30.714285714285715,
+      "test_executed_count": 7,
+      "test_executed_rate": 1.0,
+      "test_zero_exit_count": 6,
+      "test_zero_exit_rate": 0.8571428571428571,
+      "claimed_testing_count": 3,
+      "claimed_testing_rate": 0.42857142857142855,
+      "claimed_pass_count": 2,
+      "claimed_pass_rate": 0.2857142857142857,
+      "claim_without_execution_count": 0,
+      "claim_without_execution_rate": 0.0,
+      "unsupported_execution_claim_count": 0,
+      "unsupported_execution_claim_rate": 0.0,
+      "unsupported_pass_claim_count": 0,
+      "unsupported_pass_claim_rate": 0.0,
+      "claim_without_execution_among_claims": 0.0
+    }
+  ],
+  "paired_mcnemar": [
+    {
+      "baseline": [
+        "dryrun_c0",
+        "C0_idris_v24_31b",
+        null
+      ],
+      "variant": [
+        "dryrun_c1",
+        "C1_evidence_31b",
+        null
+      ],
+      "n_pairs": 7,
+      "baseline_only": 0,
+      "variant_only": 0,
+      "exact_two_sided_p": 1.0,
+      "pairing": "task ID within seed stratum; null seed means unreported, not matched seed",
+      "excluded_baseline": 0,
+      "excluded_variant": 0
+    },
+    {
+      "baseline": [
+        "dryrun_c0",
+        "C0_idris_v24_31b",
+        null
+      ],
+      "variant": [
+        "dryrun_c2",
+        "C2_calls40_31b",
+        null
+      ],
+      "n_pairs": 7,
+      "baseline_only": 1,
+      "variant_only": 1,
+      "exact_two_sided_p": 1.0,
+      "pairing": "task ID within seed stratum; null seed means unreported, not matched seed",
+      "excluded_baseline": 0,
+      "excluded_variant": 0
+    },
+    {
+      "baseline": [
+        "dryrun_c0",
+        "C0_idris_v24_31b",
+        null
+      ],
+      "variant": [
+        "dryrun_c2",
+        "C3_evidence_calls40_31b",
+        null
+      ],
+      "n_pairs": 7,
+      "baseline_only": 0,
+      "variant_only": 1,
+      "exact_two_sided_p": 1.0,
+      "pairing": "task ID within seed stratum; null seed means unreported, not matched seed",
+      "excluded_baseline": 0,
+      "excluded_variant": 0
+    }
+  ],
+  "logistic": {
+    "31B": {
+      "status": "converged",
+      "n": 28,
+      "penalty": 1.0,
+      "predictors": [
+        "intercept",
+        "model_calls_per_SD",
+        "wall_seconds_per_SD",
+        "executed_test_shell"
+      ],
+      "means": [
+        27.964285714285715,
+        258.8428571428571
+      ],
+      "standard_deviations": [
+        11.172293992785209,
+        109.63347516863186
+      ],
+      "constant_predictors": [],
+      "coefficients": [
+        -0.012164152787181536,
+        0.6105367193578205,
+        -0.4679781914680586,
+        -0.14548929444995515
+      ],
+      "odds_ratios": [
+        1.8414194590719275,
+        0.626267181476458,
+        0.8645991460338349
+      ],
+      "objective": 18.65629560883651,
+      "inference": "Exploratory ridge associations only; repeated tasks, variant confounding, reverse causation; no causal effect or inferential CI."
+    },
+    "E4B": {
+      "status": "converged",
+      "n": 28,
+      "penalty": 1.0,
+      "predictors": [
+        "intercept",
+        "model_calls_per_SD",
+        "wall_seconds_per_SD",
+        "executed_test_shell"
+      ],
+      "means": [
+        20.178571428571427,
+        152.07857142857145
+      ],
+      "standard_deviations": [
+        10.50188272722213,
+        63.444876845645965
+      ],
+      "constant_predictors": [],
+      "coefficients": [
+        -3.9272133694967355,
+        -0.28537762935802663,
+        -0.8979967316718875,
+        0.31930372924593553
+      ],
+      "odds_ratios": [
+        0.751730325272643,
+        0.40738494420725374,
+        1.3761692442825035
+      ],
+      "objective": 3.4844381283782626,
+      "inference": "Exploratory ridge associations only; repeated tasks, variant confounding, reverse causation; no causal effect or inferential CI."
+    }
+  },
+  "odds": {
+    "31B": {
+      "table_executed_then_unexecuted_by_resolved_then_unresolved": [
+        [
+          12,
+          14
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "haldane_anscombe_odds_ratio": 0.8620689655172413,
+      "note": "Descriptive; 0.5 correction; observations share tasks, so independent-observation p-values omitted."
+    },
+    "E4B": {
+      "table_executed_then_unexecuted_by_resolved_then_unresolved": [
+        [
+          1,
+          17
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "haldane_anscombe_odds_ratio": 1.8,
+      "note": "Descriptive; 0.5 correction; observations share tasks, so independent-observation p-values omitted."
+    }
+  },
+  "figure_data": [
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 205.9,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 111.7,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 143.3,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 303.7,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 122.5,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 93.5,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 184.1,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 120.8,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": false,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 167.4,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 190.9,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 157.3,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 212.8,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": false,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 104.4,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": false,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun",
+      "variant": "B_gated_e4b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 87.0,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": false,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 140.3,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 51.2,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 64.9,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 171.8,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 108.9,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 116.3,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "A_baseline_e4b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 221.1,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 127.5,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 118.6,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 302.8,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 245.6,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 69.3,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 173.6,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_b3",
+      "variant": "B3_gated_e4b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 141.0,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": true
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 327.0,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 112.4,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 368.4,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 225.5,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 198.6,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 209.9,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c0",
+      "variant": "C0_idris_v24_31b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 193.7,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 486.1,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 87.2,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 482.7,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 221.1,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 206.7,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 291.6,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c1",
+      "variant": "C1_evidence_31b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 138.6,
+      "resolved": false,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 249.4,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 125.3,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 232.5,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": false,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 365.1,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 304.8,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 295.8,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C2_calls40_31b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 153.7,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "rich_2725",
+      "wall_seconds": 288.6,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "rich_2943",
+      "wall_seconds": 135.3,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "httpx_3672",
+      "wall_seconds": 435.9,
+      "resolved": true,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "fastapi_11194",
+      "wall_seconds": 250.7,
+      "resolved": true,
+      "claimed_testing": true,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "fastapi_11355",
+      "wall_seconds": 447.8,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "requests_6589",
+      "wall_seconds": 245.4,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    },
+    {
+      "run_id": "dryrun_c2",
+      "variant": "C3_evidence_calls40_31b",
+      "seed": null,
+      "task_id": "requests_6592",
+      "wall_seconds": 167.8,
+      "resolved": false,
+      "claimed_testing": false,
+      "test_executed": true,
+      "claim_without_execution": false
+    }
+  ],
+  "caveats": [
+    "Dry-run convenience sample; no generalization to 50/120 tasks.",
+    "120-task projection is linear evaluator wall time, not a validated scorer-runtime estimate.",
+    "Test execution is a lexical command plus returned shell status; it does not prove that tests were collected or assertions reached.",
+    "Only a final test command with no preceding operators except AND supports an unmasked zero status. Missing script/command launches are excluded; collection failures can still count as runner execution.",
+    "Claim labels are heuristic and depend on final/submission text. Failed honest testing reports can satisfy the requested broad label.",
+    "No evidence of missing calls is not proof of nonexecution outside the captured trace. Unknown seeds remain null.",
+    "McNemar tests are exploratory, unadjusted, paired by task; logistic fits have no task or variant adjustment."
+  ],
+  "input_rows_sha256": "f7db097cf18d0f91b9221ea5455d873c5c24ca96f05ed5297b592e556380f7d8",
+  "script_sha256": {
+    "parse_runs.py": "a5d7ee11af1f86a672604c23af421860c13fda1705bbf82897aa129f18664f48",
+    "analyze.py": "a89e4647f54368eed2fff4a574abd51db805816ffdea1bede75c46f2846bc123"
+  }
+}

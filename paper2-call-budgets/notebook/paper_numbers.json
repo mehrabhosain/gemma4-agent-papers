@@ -1,0 +1,1203 @@
+{
+ "path_syntax": "(also stored in the file): \"<file>:<path>\", where <file> is relative to analysis/ and <path> is dot-separated.\nA segment \"name[key=val]\" picks the list element whose `key` equals `val` (\"key/i=val\" compares element[key][i]); a segment \"name[i]\" with an integer picks by index.\nEntries with \"check\": \"external\" are configuration facts or leaderboard scores that are not in numbers.json (source given in \"note\").",
+ "numbers": [
+  {
+   "id": "intro_c0_cap_r1",
+   "text_in_paper": "17 of 50 practice tasks",
+   "source": "run1/numbers.json:budget.per_variant[variant=C0_idris_v24_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 17
+  },
+  {
+   "id": "intro_c1_public",
+   "text_in_paper": "0.12",
+   "value": 0.12,
+   "check": "external",
+   "note": "Kaggle submissions, ref 58152469 (notes/SETUP_FACTS.md section 4)"
+  },
+  {
+   "id": "intro_c0_public",
+   "text_in_paper": "0.20",
+   "value": 0.2,
+   "check": "external",
+   "note": "Kaggle submissions, ref 58100988 (notes/SETUP_FACTS.md section 4)"
+  },
+  {
+   "id": "intro_c0_spread",
+   "text_in_paper": "0.17 to 0.24",
+   "value": [
+    0.17,
+    0.24
+   ],
+   "check": "external",
+   "note": "other teams' runs of C0's bytes (notes/SETUP_FACTS.md section 4)"
+  },
+  {
+   "id": "setup_tasks",
+   "text_in_paper": "50 of the 129 ... fastapi 25, rich 19, requests 5 and httpx 1",
+   "value": [
+    50,
+    129,
+    25,
+    19,
+    5,
+    1
+   ],
+   "check": "external",
+   "note": "G2_tasks.json; SETUP_FACTS section 3"
+  },
+  {
+   "id": "setup_caps",
+   "text_in_paper": "Table 1 caps and 240 s command cap",
+   "value": "28/80/8, 40/120/8, 40/120/7, 240 s",
+   "check": "external",
+   "note": "SUB/*/eval_config.yaml; SETUP_FACTS section 1"
+  },
+  {
+   "id": "setup_anchor",
+   "text_in_paper": "233.6 s",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.parameters.anchor_seconds",
+   "round": 1,
+   "scale": 1.0,
+   "value": 233.6
+  },
+  {
+   "id": "setup_c0_proj",
+   "text_in_paper": "9.95 h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C0_idris_v24_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 9.95
+  },
+  {
+   "id": "setup_threshold",
+   "text_in_paper": "10.5 h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.parameters.threshold_hours",
+   "round": 1,
+   "scale": 1.0,
+   "value": 10.5
+  },
+  {
+   "id": "setup_resamples",
+   "text_in_paper": "4,000 resamples",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.parameters.resamples",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4000
+  },
+  {
+   "id": "t2_c0_res_r1",
+   "text_in_paper": "Table 2 resolved Run 1",
+   "source": "run1/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 15
+  },
+  {
+   "id": "t2_c0_res_r2",
+   "text_in_paper": "Table 2 resolved Run 2",
+   "source": "run2/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 16
+  },
+  {
+   "id": "t2_c0_cap_r1",
+   "text_in_paper": "Table 2 at call cap Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C0_idris_v24_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 17
+  },
+  {
+   "id": "t2_c0_cap_r2",
+   "text_in_paper": "Table 2 at call cap Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C0_idris_v24_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 19
+  },
+  {
+   "id": "t2_c0_res_r4",
+   "text_in_paper": "Table 2 resolved Run 4",
+   "source": "run4/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 18
+  },
+  {
+   "id": "t2_c0_cap_r4",
+   "text_in_paper": "Table 2 at call cap Run 4 (C0 also \u00a75)",
+   "source": "run4/numbers.json:budget.per_variant[variant=C0_idris_v24_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 14
+  },
+  {
+   "id": "t2_c0_proj",
+   "text_in_paper": "Table 2 projected h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C0_idris_v24_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 9.95
+  },
+  {
+   "id": "t2_c2_res_r1",
+   "text_in_paper": "Table 2 resolved Run 1",
+   "source": "run1/numbers.json:per_variant[variant=C2_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 18
+  },
+  {
+   "id": "t2_c2_res_r2",
+   "text_in_paper": "Table 2 resolved Run 2",
+   "source": "run2/numbers.json:per_variant[variant=C2_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 19
+  },
+  {
+   "id": "t2_c2_cap_r1",
+   "text_in_paper": "Table 2 at call cap Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C2_calls40_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 9
+  },
+  {
+   "id": "t2_c2_cap_r2",
+   "text_in_paper": "Table 2 at call cap Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C2_calls40_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 7
+  },
+  {
+   "id": "t2_c2_res_r4",
+   "text_in_paper": "Table 2 resolved Run 4",
+   "source": "run4/numbers.json:per_variant[variant=C2_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 18
+  },
+  {
+   "id": "t2_c2_cap_r4",
+   "text_in_paper": "Table 2 at call cap Run 4 (C0 also \u00a75)",
+   "source": "run4/numbers.json:budget.per_variant[variant=C2_calls40_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 6
+  },
+  {
+   "id": "t2_c2_proj",
+   "text_in_paper": "Table 2 projected h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.73
+  },
+  {
+   "id": "t2_c2_lo",
+   "text_in_paper": "Table 2 90 % interval low",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].ci90_hours[0]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.3
+  },
+  {
+   "id": "t2_c2_hi",
+   "text_in_paper": "Table 2 90 % interval high",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].ci90_hours[1]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 11.18
+  },
+  {
+   "id": "t2_c2_p",
+   "text_in_paper": "Table 2 resamples > 10.5 h (%)",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].probability_over_10_5",
+   "round": 0,
+   "scale": 100.0,
+   "value": 82
+  },
+  {
+   "id": "t2_c2_mcn_r1",
+   "text_in_paper": "Table 2 McNemar p Run 1",
+   "source": "run1/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.25
+  },
+  {
+   "id": "t2_c2_mcn_r2",
+   "text_in_paper": "Table 2 McNemar p Run 2",
+   "source": "run2/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.375
+  },
+  {
+   "id": "t2_c2_mcn_r4",
+   "text_in_paper": "Table 2 McNemar p Run 4",
+   "source": "run4/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 1.0
+  },
+  {
+   "id": "t2_c2_up",
+   "text_in_paper": "Table 2 tasks up vs C0 (both runs)",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C2_calls40_31b].tasks_up",
+   "round": 0,
+   "scale": 1.0,
+   "value": 9
+  },
+  {
+   "id": "t2_c2_down",
+   "text_in_paper": "Table 2 tasks down vs C0 (both runs)",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C2_calls40_31b].tasks_down",
+   "round": 0,
+   "scale": 1.0,
+   "value": 2
+  },
+  {
+   "id": "t2_c2_signp",
+   "text_in_paper": "Table 2 task-cluster sign p",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C2_calls40_31b].exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.07
+  },
+  {
+   "id": "t2_c3_res_r1",
+   "text_in_paper": "Table 2 resolved Run 1",
+   "source": "run1/numbers.json:per_variant[variant=C3_evidence_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 17
+  },
+  {
+   "id": "t2_c3_res_r2",
+   "text_in_paper": "Table 2 resolved Run 2",
+   "source": "run2/numbers.json:per_variant[variant=C3_evidence_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 19
+  },
+  {
+   "id": "t2_c3_cap_r1",
+   "text_in_paper": "Table 2 at call cap Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C3_evidence_calls40_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 12
+  },
+  {
+   "id": "t2_c3_cap_r2",
+   "text_in_paper": "Table 2 at call cap Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C3_evidence_calls40_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 9
+  },
+  {
+   "id": "t2_c3_res_r4",
+   "text_in_paper": "Table 2 resolved Run 4",
+   "source": "run4/numbers.json:per_variant[variant=C3_evidence_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 19
+  },
+  {
+   "id": "t2_c3_cap_r4",
+   "text_in_paper": "Table 2 at call cap Run 4 (C0 also \u00a75)",
+   "source": "run4/numbers.json:budget.per_variant[variant=C3_evidence_calls40_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 10
+  },
+  {
+   "id": "t2_c3_proj",
+   "text_in_paper": "Table 2 projected h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C3_evidence_calls40_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.52
+  },
+  {
+   "id": "t2_c3_lo",
+   "text_in_paper": "Table 2 90 % interval low",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C3_evidence_calls40_31b].ci90_hours[0]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.14
+  },
+  {
+   "id": "t2_c3_hi",
+   "text_in_paper": "Table 2 90 % interval high",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C3_evidence_calls40_31b].ci90_hours[1]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.94
+  },
+  {
+   "id": "t2_c3_p",
+   "text_in_paper": "Table 2 resamples > 10.5 h (%)",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C3_evidence_calls40_31b].probability_over_10_5",
+   "round": 0,
+   "scale": 100.0,
+   "value": 54
+  },
+  {
+   "id": "t2_c3_mcn_r1",
+   "text_in_paper": "Table 2 McNemar p Run 1",
+   "source": "run1/numbers.json:paired_mcnemar[variant/1=C3_evidence_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.625
+  },
+  {
+   "id": "t2_c3_mcn_r2",
+   "text_in_paper": "Table 2 McNemar p Run 2",
+   "source": "run2/numbers.json:paired_mcnemar[variant/1=C3_evidence_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.508
+  },
+  {
+   "id": "t2_c3_mcn_r4",
+   "text_in_paper": "Table 2 McNemar p Run 4",
+   "source": "run4/numbers.json:paired_mcnemar[variant/1=C3_evidence_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 1.0
+  },
+  {
+   "id": "t2_c3_up",
+   "text_in_paper": "Table 2 tasks up vs C0 (both runs)",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C3_evidence_calls40_31b].tasks_up",
+   "round": 0,
+   "scale": 1.0,
+   "value": 9
+  },
+  {
+   "id": "t2_c3_down",
+   "text_in_paper": "Table 2 tasks down vs C0 (both runs)",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C3_evidence_calls40_31b].tasks_down",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "t2_c3_signp",
+   "text_in_paper": "Table 2 task-cluster sign p",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C3_evidence_calls40_31b].exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.15
+  },
+  {
+   "id": "t2_c4_res_r1",
+   "text_in_paper": "Table 2 resolved Run 1",
+   "source": "run1/numbers.json:per_variant[variant=C4_small_results_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 17
+  },
+  {
+   "id": "t2_c4_res_r2",
+   "text_in_paper": "Table 2 resolved Run 2",
+   "source": "run2/numbers.json:per_variant[variant=C4_small_results_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 19
+  },
+  {
+   "id": "t2_c4_cap_r1",
+   "text_in_paper": "Table 2 at call cap Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C4_small_results_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 11
+  },
+  {
+   "id": "t2_c4_cap_r2",
+   "text_in_paper": "Table 2 at call cap Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C4_small_results_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 7
+  },
+  {
+   "id": "t2_c4_res_r4",
+   "text_in_paper": "Table 2 resolved Run 4",
+   "source": "run4/numbers.json:per_variant[variant=C4_small_results_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 16
+  },
+  {
+   "id": "t2_c4_cap_r4",
+   "text_in_paper": "Table 2 at call cap Run 4 (C0 also \u00a75)",
+   "source": "run4/numbers.json:budget.per_variant[variant=C4_small_results_31b].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 8
+  },
+  {
+   "id": "t2_c4_proj",
+   "text_in_paper": "Table 2 projected h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.73
+  },
+  {
+   "id": "t2_c4_lo",
+   "text_in_paper": "Table 2 90 % interval low",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].ci90_hours[0]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.33
+  },
+  {
+   "id": "t2_c4_hi",
+   "text_in_paper": "Table 2 90 % interval high",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].ci90_hours[1]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 11.15
+  },
+  {
+   "id": "t2_c4_p",
+   "text_in_paper": "Table 2 resamples > 10.5 h (%)",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].probability_over_10_5",
+   "round": 0,
+   "scale": 100.0,
+   "value": 82
+  },
+  {
+   "id": "t2_c4_mcn_r1",
+   "text_in_paper": "Table 2 McNemar p Run 1",
+   "source": "run1/numbers.json:paired_mcnemar[variant/1=C4_small_results_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.688
+  },
+  {
+   "id": "t2_c4_mcn_r2",
+   "text_in_paper": "Table 2 McNemar p Run 2",
+   "source": "run2/numbers.json:paired_mcnemar[variant/1=C4_small_results_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.453
+  },
+  {
+   "id": "t2_c4_mcn_r4",
+   "text_in_paper": "Table 2 McNemar p Run 4",
+   "source": "run4/numbers.json:paired_mcnemar[variant/1=C4_small_results_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.625
+  },
+  {
+   "id": "t2_c4_up",
+   "text_in_paper": "Table 2 tasks up vs C0 (both runs)",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C4_small_results_31b].tasks_up",
+   "round": 0,
+   "scale": 1.0,
+   "value": 7
+  },
+  {
+   "id": "t2_c4_down",
+   "text_in_paper": "Table 2 tasks down vs C0 (both runs)",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C4_small_results_31b].tasks_down",
+   "round": 0,
+   "scale": 1.0,
+   "value": 2
+  },
+  {
+   "id": "t2_c4_signp",
+   "text_in_paper": "Table 2 task-cluster sign p",
+   "source": "pooled_run1_run2_run4/numbers.json:task_cluster_vs_c0[variant=C4_small_results_31b].exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.18
+  },
+  {
+   "id": "s41_c2_gain_r1",
+   "text_in_paper": "three more tasks than C0 (Run 1)",
+   "sources": [
+    "run1/numbers.json:per_variant[variant=C2_calls40_31b].resolved",
+    "run1/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved"
+   ],
+   "op": "a-b",
+   "round": 0,
+   "value": 3
+  },
+  {
+   "id": "s41_c2_gain_r2",
+   "text_in_paper": "three more tasks than C0 (Run 2)",
+   "sources": [
+    "run2/numbers.json:per_variant[variant=C2_calls40_31b].resolved",
+    "run2/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved"
+   ],
+   "op": "a-b",
+   "round": 0,
+   "value": 3
+  },
+  {
+   "id": "s41_c2_gain_r4",
+   "text_in_paper": "tied it in Run 4 (0)",
+   "sources": [
+    "run4/numbers.json:per_variant[variant=C2_calls40_31b].resolved",
+    "run4/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved"
+   ],
+   "op": "a-b",
+   "round": 0,
+   "value": 0
+  },
+  {
+   "id": "s41_hour",
+   "text_in_paper": "about three-quarters of an hour more than C0 (0.78 h)",
+   "sources": [
+    "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].projected_hours",
+    "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C0_idris_v24_31b].projected_hours"
+   ],
+   "op": "a-b",
+   "round": 2,
+   "value": 0.78
+  },
+  {
+   "id": "t3_c2_empty_r1",
+   "text_in_paper": "Table 3 empty patches Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C2_calls40_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 9
+  },
+  {
+   "id": "t3_c2_empty_r2",
+   "text_in_paper": "Table 3 empty patches Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C2_calls40_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 7
+  },
+  {
+   "id": "t3_c2_empty_r4",
+   "text_in_paper": "Table 3 empty patches Run 4",
+   "source": "run4/numbers.json:budget.per_variant[variant=C2_calls40_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 5
+  },
+  {
+   "id": "t3_c3_empty_r1",
+   "text_in_paper": "Table 3 empty patches Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C3_evidence_calls40_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 13
+  },
+  {
+   "id": "t3_c3_empty_r2",
+   "text_in_paper": "Table 3 empty patches Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C3_evidence_calls40_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 7
+  },
+  {
+   "id": "t3_c3_empty_r4",
+   "text_in_paper": "Table 3 empty patches Run 4",
+   "source": "run4/numbers.json:budget.per_variant[variant=C3_evidence_calls40_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 6
+  },
+  {
+   "id": "t3_c4_empty_r1",
+   "text_in_paper": "Table 3 empty patches Run 1",
+   "source": "run1/numbers.json:budget.per_variant[variant=C4_small_results_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "t3_c4_empty_r2",
+   "text_in_paper": "Table 3 empty patches Run 2",
+   "source": "run2/numbers.json:budget.per_variant[variant=C4_small_results_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 7
+  },
+  {
+   "id": "t3_c4_empty_r4",
+   "text_in_paper": "Table 3 empty patches Run 4",
+   "source": "run4/numbers.json:budget.per_variant[variant=C4_small_results_31b].empty_patch.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 6
+  },
+  {
+   "id": "t3_c2gain_onlyv_r1",
+   "text_in_paper": "Table 3 only C2",
+   "source": "run1/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].variant_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "t3_c2gain_only0_r1",
+   "text_in_paper": "Table 3 only C0",
+   "source": "run1/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].baseline_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 0
+  },
+  {
+   "id": "t3_empty_onlyc3_r1",
+   "text_in_paper": "Table 3 only C3 empty",
+   "source": "run1/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.right_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 8
+  },
+  {
+   "id": "t3_empty_onlyc2_r1",
+   "text_in_paper": "Table 3 only C2 empty",
+   "source": "run1/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.left_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4
+  },
+  {
+   "id": "t3_empty_p_r1",
+   "text_in_paper": "Table 3 empty-patch p",
+   "source": "run1/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.exact_two_sided_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.39
+  },
+  {
+   "id": "t3_c4_proj_r1",
+   "text_in_paper": "Table 3 C4 projected hours",
+   "source": "run1/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.46
+  },
+  {
+   "id": "t3_c2gain_onlyv_r2",
+   "text_in_paper": "Table 3 only C2",
+   "source": "run2/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].variant_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4
+  },
+  {
+   "id": "t3_c2gain_only0_r2",
+   "text_in_paper": "Table 3 only C0",
+   "source": "run2/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].baseline_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 1
+  },
+  {
+   "id": "t3_empty_onlyc3_r2",
+   "text_in_paper": "Table 3 only C3 empty",
+   "source": "run2/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.right_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4
+  },
+  {
+   "id": "t3_empty_onlyc2_r2",
+   "text_in_paper": "Table 3 only C2 empty",
+   "source": "run2/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.left_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4
+  },
+  {
+   "id": "t3_empty_p_r2",
+   "text_in_paper": "Table 3 empty-patch p",
+   "source": "run2/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.exact_two_sided_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 1.0
+  },
+  {
+   "id": "t3_c4_proj_r2",
+   "text_in_paper": "Table 3 C4 projected hours",
+   "source": "run2/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 11.46
+  },
+  {
+   "id": "t3_c2gain_onlyv_r4",
+   "text_in_paper": "Table 3 only C2",
+   "source": "run4/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].variant_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "t3_c2gain_only0_r4",
+   "text_in_paper": "Table 3 only C0",
+   "source": "run4/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].baseline_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "t3_empty_onlyc3_r4",
+   "text_in_paper": "Table 3 only C3 empty",
+   "source": "run4/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.right_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 5
+  },
+  {
+   "id": "t3_empty_onlyc2_r4",
+   "text_in_paper": "Table 3 only C2 empty",
+   "source": "run4/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.left_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4
+  },
+  {
+   "id": "t3_empty_p_r4",
+   "text_in_paper": "Table 3 empty-patch p",
+   "source": "run4/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].empty_patch.exact_two_sided_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 1.0
+  },
+  {
+   "id": "t3_c4_proj_r4",
+   "text_in_paper": "Table 3 C4 projected hours",
+   "source": "run4/numbers.json:scorer_projection.variants[variant=C4_small_results_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.32
+  },
+  {
+   "id": "t3_ms_tasks",
+   "text_in_paper": "same 20 tasks",
+   "source": "matched_shard/numbers.json:n_matched_tasks",
+   "round": 0,
+   "scale": 1.0,
+   "value": 20
+  },
+  {
+   "id": "t3_ms_common",
+   "text_in_paper": "11 tasks edited by both arms in all three runs",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run4.n_pairs",
+   "round": 0,
+   "scale": 1.0,
+   "value": 11
+  },
+  {
+   "id": "t3_ms_mean_r4",
+   "text_in_paper": "Table 3 same-20-task Run 4 (and \u00a74.2)",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.run4_calls_before_first_edit_same20.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 4.23
+  },
+  {
+   "id": "t3_ms_n_r4",
+   "text_in_paper": "Table 3 same-20-task pairs Run 4",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.run4_calls_before_first_edit_same20.n_pairs",
+   "round": 0,
+   "scale": 1.0,
+   "value": 13
+  },
+  {
+   "id": "t3_ms_p_r4",
+   "text_in_paper": "Table 3 same-20-task sign p Run 4",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.run4_calls_before_first_edit_same20.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.15
+  },
+  {
+   "id": "t3_msc3_mean_r1",
+   "text_in_paper": "Table 3 3-run common-task C3 minus C2 (and \u00a74.2)",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run1.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 4.91
+  },
+  {
+   "id": "t3_msc3_p_r1",
+   "text_in_paper": "Table 3 3-run common-task sign p",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run1.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.04
+  },
+  {
+   "id": "t3_msc3_mean_r2",
+   "text_in_paper": "Table 3 3-run common-task C3 minus C2 (and \u00a74.2)",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run2.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.82
+  },
+  {
+   "id": "t3_msc3_p_r2",
+   "text_in_paper": "Table 3 3-run common-task sign p",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run2.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.55
+  },
+  {
+   "id": "t3_msc3_mean_r4",
+   "text_in_paper": "Table 3 3-run common-task C3 minus C2 (and \u00a74.2)",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run4.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 3.82
+  },
+  {
+   "id": "t3_msc3_p_r4",
+   "text_in_paper": "Table 3 3-run common-task sign p",
+   "source": "pooled_run1_run2_run4/numbers.json:matched_pre_edit.runs_124_on_common_ids.run4.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.34
+  },
+  {
+   "id": "t3_all50_mean_r2",
+   "text_in_paper": "Table 3 all-50 C3 minus C2 (and \u00a74.2)",
+   "source": "run2/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].calls_before_first_edit.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 1.22
+  },
+  {
+   "id": "t3_all50_n_r2",
+   "text_in_paper": "Table 3 all-50 pairs",
+   "source": "run2/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].calls_before_first_edit.n_pairs",
+   "round": 0,
+   "scale": 1.0,
+   "value": 41
+  },
+  {
+   "id": "t3_all50_p_r2",
+   "text_in_paper": "Table 3 all-50 sign p (and \u00a74.2)",
+   "source": "run2/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].calls_before_first_edit.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.52
+  },
+  {
+   "id": "t3_all50_mean_r4",
+   "text_in_paper": "Table 3 all-50 C3 minus C2 (and \u00a74.2)",
+   "source": "run4/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].calls_before_first_edit.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 3.23
+  },
+  {
+   "id": "t3_all50_n_r4",
+   "text_in_paper": "Table 3 all-50 pairs",
+   "source": "run4/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].calls_before_first_edit.n_pairs",
+   "round": 0,
+   "scale": 1.0,
+   "value": 40
+  },
+  {
+   "id": "t3_all50_p_r4",
+   "text_in_paper": "Table 3 all-50 sign p (and \u00a74.2)",
+   "source": "run4/numbers.json:budget.paired_comparisons[right=C3_evidence_calls40_31b].calls_before_first_edit.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.02
+  },
+  {
+   "id": "t3_ms_mean_r1",
+   "text_in_paper": "Table 3 same-20-task C3 minus C2 calls before first edit (and \u00a74.2)",
+   "source": "matched_shard/numbers.json:runs.run1.calls_before_first_edit.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 4.25
+  },
+  {
+   "id": "t3_ms_n_r1",
+   "text_in_paper": "Table 3 same-20-task pairs",
+   "source": "matched_shard/numbers.json:runs.run1.calls_before_first_edit.n_pairs",
+   "round": 0,
+   "scale": 1.0,
+   "value": 12
+  },
+  {
+   "id": "t3_ms_p_r1",
+   "text_in_paper": "Table 3 same-20-task sign p",
+   "source": "matched_shard/numbers.json:runs.run1.calls_before_first_edit.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.11
+  },
+  {
+   "id": "t3_ms_mean_r2",
+   "text_in_paper": "Table 3 same-20-task C3 minus C2 calls before first edit (and \u00a74.2)",
+   "source": "matched_shard/numbers.json:runs.run2.calls_before_first_edit.delta_right_minus_left.mean",
+   "round": 2,
+   "scale": 1.0,
+   "value": 1.53
+  },
+  {
+   "id": "t3_ms_n_r2",
+   "text_in_paper": "Table 3 same-20-task pairs",
+   "source": "matched_shard/numbers.json:runs.run2.calls_before_first_edit.n_pairs",
+   "round": 0,
+   "scale": 1.0,
+   "value": 15
+  },
+  {
+   "id": "t3_ms_p_r2",
+   "text_in_paper": "Table 3 same-20-task sign p",
+   "source": "matched_shard/numbers.json:runs.run2.calls_before_first_edit.exact_sign_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.42
+  },
+  {
+   "id": "s42_dry_c3",
+   "text_in_paper": "4 of 7",
+   "source": "dryrun/numbers.json:per_variant[variant=C3_evidence_calls40_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 4
+  },
+  {
+   "id": "s42_dry_c0",
+   "text_in_paper": "C0's 3",
+   "source": "dryrun/numbers.json:per_variant[variant=C0_idris_v24_31b].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "s43_c5_res",
+   "text_in_paper": "16 of 50",
+   "source": "run3/numbers.json:per_variant[variant=C5].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 16
+  },
+  {
+   "id": "s43_c0_res",
+   "text_in_paper": "18 for C0",
+   "source": "run3/numbers.json:per_variant[variant=C0_g2c].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 18
+  },
+  {
+   "id": "s43_only_c5",
+   "text_in_paper": "One task only by C5",
+   "source": "run3/numbers.json:paired_mcnemar[0].variant_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 1
+  },
+  {
+   "id": "s43_only_c0",
+   "text_in_paper": "three only by C0",
+   "source": "run3/numbers.json:paired_mcnemar[0].baseline_only",
+   "round": 0,
+   "scale": 1.0,
+   "value": 3
+  },
+  {
+   "id": "s43_mcp",
+   "text_in_paper": "p = 0.625",
+   "source": "run3/numbers.json:paired_mcnemar[0].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.625
+  },
+  {
+   "id": "s43_c5_mean",
+   "text_in_paper": "278 s",
+   "source": "run3/numbers.json:per_variant[variant=C5].mean_wall_seconds",
+   "round": 0,
+   "scale": 1.0,
+   "value": 278
+  },
+  {
+   "id": "s43_c0_mean",
+   "text_in_paper": "256 s",
+   "source": "run3/numbers.json:per_variant[variant=C0_g2c].mean_wall_seconds",
+   "round": 0,
+   "scale": 1.0,
+   "value": 256
+  },
+  {
+   "id": "s43_proj",
+   "text_in_paper": "10.60 h",
+   "source": "run3/numbers.json:scorer_projection.variants[variant=C5].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.6
+  },
+  {
+   "id": "s43_lo",
+   "text_in_paper": "9.82",
+   "source": "run3/numbers.json:scorer_projection.variants[variant=C5].ci90_hours[0]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 9.82
+  },
+  {
+   "id": "s43_hi",
+   "text_in_paper": "11.44",
+   "source": "run3/numbers.json:scorer_projection.variants[variant=C5].ci90_hours[1]",
+   "round": 2,
+   "scale": 1.0,
+   "value": 11.44
+  },
+  {
+   "id": "s43_pexc",
+   "text_in_paper": "59 % of resamples exceed 10.5 h",
+   "source": "run3/numbers.json:scorer_projection.variants[variant=C5].probability_over_10_5",
+   "round": 0,
+   "scale": 100.0,
+   "value": 59
+  },
+  {
+   "id": "s43_cap_c5",
+   "text_in_paper": "8 (at call cap)",
+   "source": "run3/numbers.json:budget.per_variant[variant=C5].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 8
+  },
+  {
+   "id": "s43_cap_c0",
+   "text_in_paper": "17 (at call cap)",
+   "source": "run3/numbers.json:budget.per_variant[variant=C0_g2c].at_call_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 17
+  },
+  {
+   "id": "s43_cap_p",
+   "text_in_paper": "paired p = 0.035",
+   "source": "run3/numbers.json:budget.paired_comparisons[0].at_call_cap.exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.035
+  },
+  {
+   "id": "s43_tcap_c5",
+   "text_in_paper": "10 (time cap)",
+   "source": "run3/numbers.json:budget.per_variant[variant=C5].at_time_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 10
+  },
+  {
+   "id": "s43_tcap_c0",
+   "text_in_paper": "6 (time cap)",
+   "source": "run3/numbers.json:budget.per_variant[variant=C0_g2c].at_time_cap.count",
+   "round": 0,
+   "scale": 1.0,
+   "value": 6
+  },
+  {
+   "id": "s43_max",
+   "text_in_paper": "720.6 s",
+   "source": "run3/numbers.json:per_variant[variant=C5].max_wall_seconds",
+   "round": 1,
+   "scale": 1.0,
+   "value": 720.6
+  },
+  {
+   "id": "s44_flags",
+   "text_in_paper": "2 / 7 / 6 / 9 flags; 80 / 200 / 100 / 200 traces",
+   "value": [
+    2,
+    7,
+    6,
+    9,
+    80,
+    200,
+    100,
+    200
+   ],
+   "check": "external",
+   "note": "notes/CLAIMS_RUN1-4.md; run2/run3/run4 claim_flags.json"
+  },
+  {
+   "id": "s44_verdicts",
+   "text_in_paper": "19 of the 24 ad-hoc probe; 1 failed runs; 3 lexical; 1 non-zero by design; 0 confirmed",
+   "value": [
+    19,
+    1,
+    3,
+    1,
+    0
+   ],
+   "check": "external",
+   "note": "analysis/run1_claim_adjudications.json + run23_claim_adjudications.json + run4_claim_adjudications.json"
+  },
+  {
+   "id": "s5_c0_rep_r3",
+   "text_in_paper": "Identical C0 files resolved 15, 16, 18 and 18 (Run 3 C0)",
+   "source": "run3/numbers.json:per_variant[variant=C0_g2c].resolved",
+   "round": 0,
+   "scale": 1.0,
+   "value": 18
+  },
+  {
+   "id": "abs_mcn_r1",
+   "text_in_paper": "paired McNemar p = 0.25 (abstract, \u00a74.1)",
+   "source": "run1/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].exact_two_sided_p",
+   "round": 2,
+   "scale": 1.0,
+   "value": 0.25
+  },
+  {
+   "id": "abs_mcn_r2",
+   "text_in_paper": "and 0.375 (abstract, \u00a74.1)",
+   "source": "run2/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].exact_two_sided_p",
+   "round": 3,
+   "scale": 1.0,
+   "value": 0.375
+  },
+  {
+   "id": "abs_mcn_r4",
+   "text_in_paper": "and 1.0 (abstract, \u00a74.1, \u00a76)",
+   "source": "run4/numbers.json:paired_mcnemar[variant/1=C2_calls40_31b].exact_two_sided_p",
+   "round": 1,
+   "scale": 1.0,
+   "value": 1.0
+  },
+  {
+   "id": "abs_proj",
+   "text_in_paper": "10.73 h",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].projected_hours",
+   "round": 2,
+   "scale": 1.0,
+   "value": 10.73
+  },
+  {
+   "id": "abs_pexc",
+   "text_in_paper": "82 % of bootstrap resamples (abstract, \u00a74.1)",
+   "source": "pooled_run1_run2_run4/numbers.json:scorer_projection.variants[variant=C2_calls40_31b].probability_over_10_5",
+   "round": 0,
+   "scale": 100.0,
+   "value": 82
+  }
+ ]
+}

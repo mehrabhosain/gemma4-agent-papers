@@ -1,0 +1,22 @@
+{
+  "n_rows": 200,
+  "resolved": {
+    "C0": 18,
+    "C2": 18,
+    "C3": 19,
+    "C4": 16
+  },
+  "n_per_variant": {
+    "C0": 50,
+    "C2": 50,
+    "C3": 50,
+    "C4": 50
+  },
+  "traces": 200,
+  "missing": [],
+  "summary_sources": [],
+  "run_id": "run4",
+  "expected_totals_match": true,
+  "complete": true,
+  "trace_budget_counter_mismatches": []
+}

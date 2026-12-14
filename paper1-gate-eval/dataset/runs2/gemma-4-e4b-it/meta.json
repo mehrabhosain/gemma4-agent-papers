@@ -1,0 +1,54 @@
+{
+ "schema": 4,
+ "model": "google/gemma-4-E4B-it",
+ "n": 164,
+ "args": {
+  "model": "google/gemma-4-E4B-it",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "temperature": 0.7,
+  "repair_rounds": 3,
+  "max_new": 2048,
+  "think": false,
+  "limit": 0,
+  "mock": false,
+  "out": "runs2/gemma-4-e4b-it"
+ },
+ "data": {
+  "dataset": "evalplus/humanevalplus",
+  "sha256": "684b00a0b6c783bb8b54495d597d0078d8637d13c2b689290a98b8168bfd4f86",
+  "fingerprint": "a0db8315dc0b6ad7"
+ },
+ "runtime": {
+  "python": "3.13.16",
+  "transformers": "5.22.1",
+  "torch": "2.11.0+cu130",
+  "model_revision": null
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "author_s": 5435.8,
+   "review_s": 790.0,
+   "total_s": 6511.6,
+   "tokens_out_cum": 323134
+  },
+  {
+   "seed": 1,
+   "author_s": 5487.4,
+   "review_s": 853.5,
+   "total_s": 6591.5,
+   "tokens_out_cum": 325961
+  },
+  {
+   "seed": 2,
+   "author_s": 5248.2,
+   "review_s": 792.4,
+   "total_s": 6325.0,
+   "tokens_out_cum": 641640
+  }
+ ]
+}

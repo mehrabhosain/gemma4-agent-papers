@@ -1,0 +1,28 @@
+{
+ "method": "d = (variant's resolved count over both runs) - (C0's resolved count over both runs), each in {0, 1, 2}.\nA task is \"up\" if d > 0, \"down\" if d < 0, tied if d = 0. Exact two-sided sign test (binomial, p = 0.5) over up + down tasks.\nThis counts tasks, not task-runs, so a task's two runs are never treated as independent pairs.\nAll tasks are kept (the Run 1 httpx_3672 setup failure is a shared 0 for every arm, so it cannot change any d).",
+ "control": "C0_idris_v24_31b",
+ "n_tasks": 50,
+ "variants": [
+  {
+   "variant": "C2_calls40_31b",
+   "tasks_up": 7,
+   "tasks_down": 1,
+   "tasks_tied": 42,
+   "exact_sign_p": 0.0703125
+  },
+  {
+   "variant": "C3_evidence_calls40_31b",
+   "tasks_up": 8,
+   "tasks_down": 3,
+   "tasks_tied": 39,
+   "exact_sign_p": 0.2265625
+  },
+  {
+   "variant": "C4_small_results_31b",
+   "tasks_up": 8,
+   "tasks_down": 2,
+   "tasks_tied": 40,
+   "exact_sign_p": 0.109375
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the writeups and datasets below."
+title: "Gemma 4 Developer Agent: Gate-Eval and call-budget writeups, code and data"
+authors:
+  - family-names: Hosain
+    given-names: Mehrab
+license: Apache-2.0
+date-released: 2026-12-14
+keywords:
+  - coding agents
+  - Gemma 4
+  - acceptance gates
+  - evaluation
+  - replication
+references:
+  - type: generic
+    title: "Gate-Eval: Auditing Gemma 4 Acceptance Gates from Functions to Repositories"
+    authors:
+      - family-names: Hosain
+        given-names: Mehrab
+    year: 2026
+    url: "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/gate-eval-gemma-4-acceptance-gates"
+    notes: "Kaggle writeup, Google - The Gemma 4 Developer Agent Paper Track"
+  - type: generic
+    title: "One Run Is Not Enough: Call Budgets and Replication in Gemma 4 Repository Agents"
+    authors:
+      - family-names: Hosain
+        given-names: Mehrab
+    year: 2026
+    url: "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups"
+    notes: "Kaggle writeup, Google - The Gemma 4 Developer Agent Paper Track"
+  - type: data
+    title: "Gate-Eval: Gemma 4 acceptance-gate proposals"
+    authors:
+      - family-names: Hosain
+        given-names: Mehrab
+    year: 2026
+    publisher:
+      name: Kaggle
+    doi: 10.34740/kaggle/dsv/21929182
+    url: "https://www.kaggle.com/datasets/mehrabhosain/gate-eval-gemma4"
+  - type: data
+    title: "Gemma 4 agent call budgets and replication"
+    authors:
+      - family-names: Hosain
+        given-names: Mehrab
+    year: 2026
+    publisher:
+      name: Kaggle
+    doi: 10.34740/kaggle/dsv/22060157
+    url: "https://www.kaggle.com/datasets/mehrabhosain/gemma4-call-budgets-paper2"

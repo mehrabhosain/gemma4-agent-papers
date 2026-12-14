@@ -1,0 +1,2534 @@
+{
+ "source": "exported by experiment/export_repo_evidence.py from the private Kaggle run records; task ids, counts, step sources, tool names and flags only (no issue text, patches, tests, code or model messages)",
+ "test_validity": {
+  "rule": "A reviewer test is valid when it fails on the unpatched code with exit status 1 and its output matches none of /\\b(ImportError|ModuleNotFoundError|SyntaxError|IndentationError|NameError)\\b|fixture '.*' not found/ ('bad error'); 'passes on base' = exit 0; 'no code' = the reply had no code block; 'exit N' = other exit status (124 = timeout). Only valid tests vote on candidates (repo_gate.py).",
+  "tasks": 25,
+  "per_task": {
+   "fastapi_11194": {
+    "A0": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "passes on base": 1,
+      "valid": 1,
+      "bad error": 2
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 2,
+      "valid": 1,
+      "passes on base": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 4
+     }
+    }
+   },
+   "fastapi_11355": {
+    "A0": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 3,
+      "valid": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 3,
+      "valid": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 3,
+      "valid": 1
+     }
+    }
+   },
+   "fastapi_12942": {
+    "A0": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "passes on base": 2,
+      "valid": 2
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "valid": 1,
+      "bad error": 2,
+      "exit 2": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 2,
+      "valid": 1,
+      "exit 2": 1
+     }
+    }
+   },
+   "fastapi_13207": {
+    "A0": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "bad error": 2,
+      "valid": 2
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "exit 2": 1,
+      "valid": 1,
+      "passes on base": 2
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "no code": 1
+     }
+    }
+   },
+   "fastapi_13537": {
+    "A0": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 3,
+      "valid": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "passes on base": 1,
+      "bad error": 1
+     }
+    }
+   },
+   "fastapi_13713": {
+    "A0": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    }
+   },
+   "fastapi_13786": {
+    "A0": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "bad error": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "bad error": 1,
+      "valid": 3
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "bad error": 2
+     }
+    }
+   },
+   "httpx_3672": {
+    "A0": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 4
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 4
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 4
+     }
+    }
+   },
+   "requests_6644": {
+    "A0": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "bad error": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "bad error": 1
+     }
+    }
+   },
+   "requests_7205": {
+    "A0": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    }
+   },
+   "requests_7309": {
+    "A0": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 3,
+      "passes on base": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    }
+   },
+   "requests_7315": {
+    "A0": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "passes on base": 2,
+      "valid": 1,
+      "bad error": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "no code": 2
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "no code": 1
+     }
+    }
+   },
+   "requests_7328": {
+    "A0": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "passes on base": 2
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 1,
+      "no code": 2,
+      "valid": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 2,
+      "no code": 2
+     }
+    }
+   },
+   "requests_7427": {
+    "A0": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "bad error": 2,
+      "passes on base": 1,
+      "valid": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "passes on base": 2
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "passes on base": 2,
+      "valid": 2
+     }
+    }
+   },
+   "requests_7433": {
+    "A0": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "bad error": 1,
+      "valid": 2,
+      "passes on base": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "no code": 1,
+      "passes on base": 1,
+      "valid": 1,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "no code": 1,
+      "bad error": 1,
+      "passes on base": 2
+     }
+    }
+   },
+   "requests_7502": {
+    "A0": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "passes on base": 1,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "passes on base": 2,
+      "valid": 1,
+      "bad error": 1
+     }
+    }
+   },
+   "rich_2725": {
+    "A0": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "passes on base": 1,
+      "valid": 3
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "passes on base": 1,
+      "valid": 3
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "passes on base": 1,
+      "valid": 3
+     }
+    }
+   },
+   "rich_2943": {
+    "A0": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "passes on base": 1,
+      "valid": 2,
+      "bad error": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "passes on base": 1,
+      "valid": 2,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "passes on base": 1,
+      "valid": 2,
+      "bad error": 1
+     }
+    }
+   },
+   "rich_3006": {
+    "A0": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "passes on base": 3,
+      "bad error": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 2,
+     "why": {
+      "valid": 2,
+      "bad error": 2
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 4
+     }
+    }
+   },
+   "rich_3043": {
+    "A0": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "valid": 1,
+      "bad error": 3
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "valid": 1,
+      "bad error": 3
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 1,
+     "why": {
+      "valid": 1,
+      "bad error": 3
+     }
+    }
+   },
+   "rich_3052": {
+    "A0": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "exit 124": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "passes on base": 1,
+      "valid": 3
+     }
+    }
+   },
+   "rich_3061": {
+    "A0": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 4,
+     "why": {
+      "valid": 4
+     }
+    }
+   },
+   "rich_3063": {
+    "A0": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 3,
+     "why": {
+      "valid": 3,
+      "passes on base": 1
+     }
+    }
+   },
+   "rich_3067": {
+    "A0": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 2,
+      "passes on base": 2
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 2,
+      "passes on base": 2
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "bad error": 2,
+      "passes on base": 2
+     }
+    }
+   },
+   "rich_3105": {
+    "A0": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "passes on base": 3,
+      "bad error": 1
+     }
+    },
+    "A1": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "passes on base": 3,
+      "bad error": 1
+     }
+    },
+    "A2": {
+     "attempted": 4,
+     "valid": 0,
+     "why": {
+      "passes on base": 3,
+      "bad error": 1
+     }
+    }
+   }
+  },
+  "totals": {
+   "A0": {
+    "attempted": 100,
+    "valid": 46,
+    "valid_rate": 0.46,
+    "why": {
+     "passes on base": 23,
+     "valid": 46,
+     "bad error": 31
+    }
+   },
+   "A1": {
+    "attempted": 100,
+    "valid": 49,
+    "valid_rate": 0.49,
+    "why": {
+     "bad error": 27,
+     "valid": 49,
+     "passes on base": 16,
+     "exit 2": 2,
+     "no code": 5,
+     "exit 124": 1
+    }
+   },
+   "A2": {
+    "attempted": 100,
+    "valid": 45,
+    "valid_rate": 0.45,
+    "why": {
+     "bad error": 32,
+     "valid": 45,
+     "exit 2": 1,
+     "no code": 5,
+     "passes on base": 17
+    }
+   }
+  }
+ },
+ "receipt_B": {
+  "description": "hosts' sample agent + reviewer sub-agent with tools run_command, read_file, search_similar_code, get_code_neighbors (prompt: repo_scale_reviewer_subagent_prompt.md); kaggle_nb/dryrun, 2026-11-02",
+  "per_task": {
+   "fastapi_11194": {
+    "reviewer_segment_steps": [
+     4,
+     5
+    ],
+    "reviewer_tool_calls": [],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": true,
+    "reply_last_exception_type": "AssertionError",
+    "main_agent_no_such_file_steps": [
+     29,
+     30
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 6,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [
+       "code_analyzer_agent"
+      ],
+      "flags": []
+     },
+     {
+      "step": 15,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 16,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 17,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 18,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 19,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 20,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 21,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 22,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 23,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 24,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 25,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 26,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 27,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 28,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 29,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 30,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 31,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 32,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 33,
+      "source": "agent",
+      "tools": [
+       "submit_patch"
+      ],
+      "flags": []
+     },
+     {
+      "step": 34,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 35,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   },
+   "fastapi_11355": {
+    "reviewer_segment_steps": [
+     4,
+     5,
+     31,
+     32
+    ],
+    "reviewer_tool_calls": [],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": true,
+    "reply_last_exception_type": null,
+    "main_agent_no_such_file_steps": [
+     35,
+     36
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 6,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [
+       "code_analyzer_agent"
+      ],
+      "flags": []
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 15,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 16,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 17,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 18,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 19,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 20,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 21,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 22,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 23,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 24,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 25,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 26,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 27,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 28,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 29,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 30,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 31,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 32,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 33,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 34,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 35,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 36,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 37,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 38,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 39,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 40,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 41,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 42,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 43,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 44,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 45,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 46,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 47,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   },
+   "httpx_3672": {
+    "reviewer_segment_steps": [
+     4,
+     5,
+     19,
+     20
+    ],
+    "reviewer_tool_calls": [],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": true,
+    "reply_last_exception_type": null,
+    "main_agent_no_such_file_steps": [
+     17,
+     33
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 6,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [
+       "get_code_neighbors"
+      ],
+      "flags": []
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 15,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 16,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 17,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 18,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 19,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 20,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 21,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 22,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 23,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 24,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 25,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 26,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 27,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 28,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 29,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 30,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 31,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 32,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 33,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 34,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 35,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 36,
+      "source": "agent",
+      "tools": [
+       "submit_patch"
+      ],
+      "flags": []
+     },
+     {
+      "step": 37,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 38,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   },
+   "requests_6589": {
+    "reviewer_segment_steps": [
+     4,
+     5,
+     6
+    ],
+    "reviewer_tool_calls": [
+     "search_similar_code"
+    ],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": true,
+    "reply_last_exception_type": "AssertionError",
+    "main_agent_no_such_file_steps": [
+     12,
+     13
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 6,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 15,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 16,
+      "source": "agent",
+      "tools": [
+       "submit_patch"
+      ],
+      "flags": []
+     },
+     {
+      "step": 17,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 18,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   },
+   "requests_6592": {
+    "reviewer_segment_steps": [
+     4,
+     5
+    ],
+    "reviewer_tool_calls": [],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": false,
+    "reply_last_exception_type": "AssertionError",
+    "main_agent_no_such_file_steps": [
+     10,
+     11
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED"
+      ]
+     },
+     {
+      "step": 6,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "submit_patch"
+      ],
+      "flags": []
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   },
+   "rich_2725": {
+    "reviewer_segment_steps": [
+     4,
+     5,
+     16,
+     17
+    ],
+    "reviewer_tool_calls": [],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": true,
+    "reply_last_exception_type": "AssertionError",
+    "main_agent_no_such_file_steps": [
+     21
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 6,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 15,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 16,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 17,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED"
+      ]
+     },
+     {
+      "step": 18,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 19,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 20,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 21,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 22,
+      "source": "agent",
+      "tools": [
+       "submit_patch"
+      ],
+      "flags": []
+     },
+     {
+      "step": 23,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 24,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   },
+   "rich_2943": {
+    "reviewer_segment_steps": [
+     4,
+     5,
+     6,
+     29,
+     30
+    ],
+    "reviewer_tool_calls": [
+     "search_similar_code"
+    ],
+    "reviewer_run_command_calls": 0,
+    "reply_status": "FAILS_AS_EXPECTED",
+    "reply_reports_failure": true,
+    "reply_traceback_names_repro_test": true,
+    "reply_last_exception_type": "AssertionError",
+    "main_agent_no_such_file_steps": [
+     27,
+     33
+    ],
+    "steps": [
+     {
+      "step": 1,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 2,
+      "source": "user",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 3,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 4,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 5,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 6,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 7,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 8,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 9,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 10,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 11,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 12,
+      "source": "agent",
+      "tools": [
+       "code_analyzer_agent"
+      ],
+      "flags": []
+     },
+     {
+      "step": 13,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 14,
+      "source": "agent",
+      "tools": [
+       "search_similar_code"
+      ],
+      "flags": []
+     },
+     {
+      "step": 15,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 16,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 17,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 18,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 19,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 20,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 21,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 22,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 23,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 24,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 25,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 26,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 27,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 28,
+      "source": "agent",
+      "tools": [
+       "repro_reviewer"
+      ],
+      "flags": []
+     },
+     {
+      "step": 29,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 30,
+      "source": "agent",
+      "tools": [],
+      "flags": [
+       "reply_has_STATUS",
+       "reply_FAILS_AS_EXPECTED",
+       "reply_traceback_names_repro_test"
+      ]
+     },
+     {
+      "step": 31,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 32,
+      "source": "system",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 33,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": [
+       "observation_no_such_file_repro_test"
+      ]
+     },
+     {
+      "step": 34,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 35,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 36,
+      "source": "agent",
+      "tools": [
+       "read_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 37,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 38,
+      "source": "agent",
+      "tools": [
+       "edit_file"
+      ],
+      "flags": []
+     },
+     {
+      "step": 39,
+      "source": "agent",
+      "tools": [
+       "run_command"
+      ],
+      "flags": []
+     },
+     {
+      "step": 40,
+      "source": "agent",
+      "tools": [
+       "submit_patch"
+      ],
+      "flags": []
+     },
+     {
+      "step": 41,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     },
+     {
+      "step": 42,
+      "source": "agent",
+      "tools": [],
+      "flags": []
+     }
+    ]
+   }
+  },
+  "totals": {
+   "tasks": 7,
+   "claimed_FAILS_AS_EXPECTED": 7,
+   "reply_reports_failure": 7,
+   "reply_traceback_names_repro_test": 6,
+   "reviewer_run_command_calls": 0,
+   "tasks_with_no_such_file": 7
+  }
+ },
+ "receipt_B3": {
+  "description": "reviewer sub-agent without tools returns the script; the main agent saves it verbatim and runs it; kaggle_nb/dryrun_b3, 2026-11-02",
+  "per_task": {
+   "fastapi_11194": {
+    "repro_test_runs": 1,
+    "runs_file_missing": 0,
+    "runs_file_present": 1,
+    "file_written": true,
+    "resolved": false
+   },
+   "fastapi_11355": {
+    "repro_test_runs": 2,
+    "runs_file_missing": 2,
+    "runs_file_present": 0,
+    "file_written": false,
+    "resolved": false
+   },
+   "httpx_3672": {
+    "repro_test_runs": 2,
+    "runs_file_missing": 0,
+    "runs_file_present": 2,
+    "file_written": true,
+    "resolved": false
+   },
+   "requests_6589": {
+    "repro_test_runs": 4,
+    "runs_file_missing": 1,
+    "runs_file_present": 3,
+    "file_written": true,
+    "resolved": false
+   },
+   "requests_6592": {
+    "repro_test_runs": 1,
+    "runs_file_missing": 0,
+    "runs_file_present": 1,
+    "file_written": true,
+    "resolved": false
+   },
+   "rich_2725": {
+    "repro_test_runs": 2,
+    "runs_file_missing": 0,
+    "runs_file_present": 2,
+    "file_written": true,
+    "resolved": false
+   },
+   "rich_2943": {
+    "repro_test_runs": 2,
+    "runs_file_missing": 2,
+    "runs_file_present": 0,
+    "file_written": false,
+    "resolved": false
+   }
+  },
+  "totals": {
+   "tasks": 7,
+   "file_written": 5,
+   "resolved": 0
+  },
+  "ungated_A_same_run": {
+   "resolved": [
+    "rich_2943"
+   ],
+   "n": 7
+  }
+ }
+}

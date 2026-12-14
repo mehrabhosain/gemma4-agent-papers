@@ -1,0 +1,262 @@
+{
+  "runs": [
+    "g2b_logs_run1",
+    "run2",
+    "run4"
+  ],
+  "scorer_projection": {
+    "parameters": {
+      "anchor_seconds": 233.6,
+      "hidden_tasks": 120,
+      "per_task_overhead_seconds": 60,
+      "startup_seconds": 600,
+      "threshold_hours": 10.5,
+      "resamples": 4000,
+      "seed": 20261110,
+      "ci_level": 0.9
+    },
+    "control": "C0_idris_v24_31b",
+    "variants": [
+      {
+        "variant": "C0_idris_v24_31b",
+        "control": "C0_idris_v24_31b",
+        "runs": [
+          "g2b_logs_run1",
+          "run2",
+          "run4"
+        ],
+        "n_task_run_pairs": 150,
+        "n_task_clusters": 50,
+        "mean_seconds": 296.858,
+        "control_mean_seconds": 296.858,
+        "projected_hours": 9.953333333333333,
+        "ci90_hours": [
+          9.953333333333333,
+          9.953333333333333
+        ],
+        "probability_over_10_5": 0.0,
+        "bootstrap_mc_se": 0.0
+      },
+      {
+        "variant": "C2_calls40_31b",
+        "control": "C0_idris_v24_31b",
+        "runs": [
+          "g2b_logs_run1",
+          "run2",
+          "run4"
+        ],
+        "n_task_run_pairs": 150,
+        "n_task_clusters": 50,
+        "mean_seconds": 326.56733333333335,
+        "control_mean_seconds": 296.858,
+        "projected_hours": 10.732617285780483,
+        "ci90_hours": [
+          10.303044181487149,
+          11.175075624909947
+        ],
+        "probability_over_10_5": 0.81925,
+        "bootstrap_mc_se": 0.006084394741878603
+      },
+      {
+        "variant": "C3_evidence_calls40_31b",
+        "control": "C0_idris_v24_31b",
+        "runs": [
+          "g2b_logs_run1",
+          "run2",
+          "run4"
+        ],
+        "n_task_run_pairs": 150,
+        "n_task_clusters": 50,
+        "mean_seconds": 318.54400000000004,
+        "control_mean_seconds": 296.858,
+        "projected_hours": 10.522163054389644,
+        "ci90_hours": [
+          10.137063479552923,
+          10.943028118197308
+        ],
+        "probability_over_10_5": 0.54025,
+        "bootstrap_mc_se": 0.00788003707954474
+      },
+      {
+        "variant": "C4_small_results_31b",
+        "control": "C0_idris_v24_31b",
+        "runs": [
+          "g2b_logs_run1",
+          "run2",
+          "run4"
+        ],
+        "n_task_run_pairs": 150,
+        "n_task_clusters": 50,
+        "mean_seconds": 326.6286666666667,
+        "control_mean_seconds": 296.858,
+        "projected_hours": 10.734226075916581,
+        "ci90_hours": [
+          10.328746872068086,
+          11.153346108216487
+        ],
+        "probability_over_10_5": 0.8215,
+        "bootstrap_mc_se": 0.006054703749978193
+      }
+    ],
+    "expected_run1_match": null,
+    "method": "Ratio of matched mean evaluator wall times. 4000 task-cluster resamples; identical sampled tasks used for every variant and all repeated runs. 5th/95th percentile interval; exceedance is bootstrap frequency, not calibrated future-runtime probability.",
+    "limitations": "Fixed anchor and overhead uncertainty omitted. Assumes relative A100 slowdown transfers to scorer. C0 interval is degenerate by construction; not zero real-world runtime uncertainty."
+  },
+  "task_cluster_vs_c0": [
+    {
+      "variant": "C2_calls40_31b",
+      "tasks_up": 9,
+      "tasks_down": 2,
+      "tasks_tied": 39,
+      "exact_sign_p": 0.0654296875
+    },
+    {
+      "variant": "C3_evidence_calls40_31b",
+      "tasks_up": 9,
+      "tasks_down": 3,
+      "tasks_tied": 38,
+      "exact_sign_p": 0.14599609375
+    },
+    {
+      "variant": "C4_small_results_31b",
+      "tasks_up": 7,
+      "tasks_down": 2,
+      "tasks_tied": 41,
+      "exact_sign_p": 0.1796875
+    }
+  ],
+  "matched_pre_edit": {
+    "matched_task_ids": [
+      "fastapi_11194",
+      "fastapi_11355",
+      "fastapi_13920",
+      "fastapi_14262",
+      "fastapi_14266",
+      "fastapi_14297",
+      "fastapi_14306",
+      "fastapi_14605",
+      "fastapi_14616",
+      "fastapi_15030",
+      "fastapi_15745",
+      "fastapi_15800",
+      "fastapi_5077",
+      "requests_6589",
+      "rich_3067",
+      "rich_3130",
+      "rich_3772",
+      "rich_3930",
+      "rich_4076",
+      "rich_4079"
+    ],
+    "run4_calls_before_first_edit_same20": {
+      "n_pairs": 13,
+      "delta_right_minus_left": {
+        "n": 13,
+        "mean": 4.230769230769231,
+        "median": 4.0,
+        "max": 17.0
+      },
+      "positive": 9,
+      "negative": 3,
+      "tied": 1,
+      "exact_sign_p": 0.14599609375,
+      "paired_bootstrap_mean_95pct_ci": [
+        -0.8461538461538461,
+        9.076923076923077
+      ],
+      "bootstrap_seed": 20261110,
+      "bootstrap_resamples": 10000
+    },
+    "run4_calls_before_first_edit_on_run12_common": {
+      "n_pairs": 11,
+      "delta_right_minus_left": {
+        "n": 11,
+        "mean": 3.8181818181818183,
+        "median": 3.0,
+        "max": 17.0
+      },
+      "positive": 7,
+      "negative": 3,
+      "tied": 1,
+      "exact_sign_p": 0.34375,
+      "paired_bootstrap_mean_95pct_ci": [
+        -2.0,
+        9.454545454545455
+      ],
+      "bootstrap_seed": 20261110,
+      "bootstrap_resamples": 10000
+    },
+    "common_edit_ids_runs124": [
+      "fastapi_13920",
+      "fastapi_14262",
+      "fastapi_14297",
+      "fastapi_14605",
+      "fastapi_15030",
+      "fastapi_15800",
+      "fastapi_5077",
+      "requests_6589",
+      "rich_3067",
+      "rich_3130",
+      "rich_3930"
+    ],
+    "runs_124_on_common_ids": {
+      "run1": {
+        "n_pairs": 11,
+        "delta_right_minus_left": {
+          "n": 11,
+          "mean": 4.909090909090909,
+          "median": 4.0,
+          "max": 13.0
+        },
+        "positive": 8,
+        "negative": 1,
+        "tied": 2,
+        "exact_sign_p": 0.0390625,
+        "paired_bootstrap_mean_95pct_ci": [
+          1.3636363636363635,
+          8.454545454545455
+        ],
+        "bootstrap_seed": 20261110,
+        "bootstrap_resamples": 10000
+      },
+      "run2": {
+        "n_pairs": 11,
+        "delta_right_minus_left": {
+          "n": 11,
+          "mean": 0.8181818181818182,
+          "median": 1.0,
+          "max": 11.0
+        },
+        "positive": 7,
+        "negative": 4,
+        "tied": 0,
+        "exact_sign_p": 0.548828125,
+        "paired_bootstrap_mean_95pct_ci": [
+          -1.6363636363636365,
+          3.4545454545454546
+        ],
+        "bootstrap_seed": 20261110,
+        "bootstrap_resamples": 10000
+      },
+      "run4": {
+        "n_pairs": 11,
+        "delta_right_minus_left": {
+          "n": 11,
+          "mean": 3.8181818181818183,
+          "median": 3.0,
+          "max": 17.0
+        },
+        "positive": 7,
+        "negative": 3,
+        "tied": 1,
+        "exact_sign_p": 0.34375,
+        "paired_bootstrap_mean_95pct_ci": [
+          -2.0,
+          9.454545454545455
+        ],
+        "bootstrap_seed": 20261110,
+        "bootstrap_resamples": 10000
+      }
+    }
+  }
+}

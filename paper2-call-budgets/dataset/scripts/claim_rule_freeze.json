@@ -1,0 +1,6 @@
+{
+  "version": "regex-v1",
+  "file": "frozen_claim_rules_v1.py",
+  "sha256": "a5d7ee11af1f86a672604c23af421860c13fda1705bbf82897aa129f18664f48",
+  "scope": "Original parse_trace, claims and command_info retained unchanged; no tuning on Run 1."
+}
